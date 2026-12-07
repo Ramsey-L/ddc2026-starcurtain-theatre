@@ -1,0 +1,10 @@
+Three original procedurally composed instrumental sketches:
+gentle.wav / Breeze Garden / 80 BPM / 48 seconds
+playful.wav / Clockwork Picnic / 100 BPM / 48 seconds
+energetic.wav / Neon Paws / 120 BPM / 48 seconds
+
+All tones and percussion are synthesized by create_music.py. No third-party recordings or samples are included.
+The compositions, generated audio, beat grids and choreography configuration in this kit are offered under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The Python sender, generator and tests may be used, modified and redistributed for this project and its further development.

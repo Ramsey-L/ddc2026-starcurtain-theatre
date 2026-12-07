@@ -1,0 +1,6 @@
+{
+  "offline_tests_passed": 25,
+  "device_motion_tested": false,
+  "dog_audio_tested": false,
+  "notes": "HTTP receiver simulation, audio file checks and speech policy mocks; no device contact."
+}

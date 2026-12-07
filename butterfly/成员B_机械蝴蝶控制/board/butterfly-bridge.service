@@ -1,0 +1,27 @@
+[Unit]
+Description=Butterfly ROS2 Bridge
+Documentation=file:///root/ros2_ws/src/butterfly_bridge
+After=esp32-service.service butterfly-dance.service
+Wants=esp32-service.service butterfly-dance.service
+
+[Service]
+Type=simple
+WorkingDirectory=/root/ros2_ws
+# systemd 不继承登录会话的环境，HOME 缺失会让 rclpy 在初始化日志目录时直接失败：
+# rcutils_expand_user failed / Failed to get logging directory
+Environment="HOME=/root"
+Environment="ROS_LOG_DIR=/root/.ros/log"
+Environment="ROS_DOMAIN_ID=0"
+Environment="PYTHONUNBUFFERED=1"
+# 直接 exec 生成的可执行脚本，不经 ros2 run 包一层，
+# 这样 systemd 拿到的就是节点本体，停止信号不会漏。
+ExecStart=/bin/bash -c 'source /opt/ros/humble/setup.bash && source /root/ros2_ws/install/setup.bash && exec /root/ros2_ws/install/butterfly_bridge/lib/butterfly_bridge/bridge'
+Restart=always
+RestartSec=5
+TimeoutStopSec=10
+KillSignal=SIGINT
+StandardOutput=append:/var/log/butterfly_bridge.log
+StandardError=append:/var/log/butterfly_bridge.log
+
+[Install]
+WantedBy=multi-user.target

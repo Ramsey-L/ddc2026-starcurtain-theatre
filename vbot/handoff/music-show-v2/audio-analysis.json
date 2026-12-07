@@ -1,0 +1,9 @@
+{
+  "duration_s": 204,
+  "sample_rate": 32000,
+  "peak": 0.8199999928474426,
+  "rms": 0.11197822540998459,
+  "finite": true,
+  "source": "deterministic_original_synthesis",
+  "live_tested": false
+}

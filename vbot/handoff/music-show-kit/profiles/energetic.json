@@ -1,0 +1,130 @@
+{
+  "format": "vbot.music-show.v1",
+  "id": "energetic",
+  "title": "霓虹小爪",
+  "music": {
+    "file": "music/energetic.wav",
+    "duration_s": 48,
+    "bpm": 120,
+    "beats_per_bar": 4,
+    "bars": 24
+  },
+  "choreography_status": "catalog_checked_live_calibration_pending",
+  "busy_policy": "skip_cue_keep_single_active_task",
+  "cues": [
+    {
+      "at_s": 0.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-1",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 8.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-2",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "ROCKYOU"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 16.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-3",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "TWIST_BUTT"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 24.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-4",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHM"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 32.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-5",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "ROCKYOU"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 40.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-energetic-6",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    }
+  ]
+}

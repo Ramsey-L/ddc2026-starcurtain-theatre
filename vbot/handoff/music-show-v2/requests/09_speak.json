@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-theatre-9",
+  "timeout_ms": 18000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "cue",
+      "action": "speak",
+      "params": {
+        "text": "谢谢你们，陪我完成第一次演出。星幕剧团，下次见！"
+      },
+      "after": []
+    }
+  ]
+}

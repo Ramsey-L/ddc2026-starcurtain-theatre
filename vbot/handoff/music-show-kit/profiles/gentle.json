@@ -1,0 +1,92 @@
+{
+  "format": "vbot.music-show.v1",
+  "id": "gentle",
+  "title": "微风花园",
+  "music": {
+    "file": "music/gentle.wav",
+    "duration_s": 48,
+    "bpm": 80,
+    "beats_per_bar": 4,
+    "bars": 16
+  },
+  "choreography_status": "catalog_checked_live_calibration_pending",
+  "busy_policy": "skip_cue_keep_single_active_task",
+  "cues": [
+    {
+      "at_s": 0.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-gentle-1",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RELAXED_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 12.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-gentle-2",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 24.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-gentle-3",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RELAXED_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 36.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-gentle-4",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    }
+  ]
+}

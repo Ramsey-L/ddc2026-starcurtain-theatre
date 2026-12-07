@@ -1,0 +1,19 @@
+# ATK-DNESP32S3B module confirmed by shield marking: ESP32-S3-WROOM-1-N16R8
+# (16MB quad flash + 8MB octal PSRAM).
+# NOTE: keep this file pure ASCII - kconfgen on zh-CN Windows reads it
+# with the GBK codec and dies on any multibyte character.
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+
+# PSRAM: required by ESP-SR (MultiNet runs from PSRAM).
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+
+# Custom partition table: 4MB app + 8MB "model" partition (srmodels.bin,
+# generated and flashed automatically by the esp-sr component).
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# Offline Chinese speech commands (MultiNet5 quant8, runtime pinyin
+# command registration). WakeNet stays off: we use push-to-talk.
+CONFIG_SR_MN_CN_MULTINET5_RECOGNITION_QUANT8=y

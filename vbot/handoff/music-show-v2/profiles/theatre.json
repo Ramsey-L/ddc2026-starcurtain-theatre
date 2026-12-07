@@ -1,0 +1,206 @@
+{
+  "format": "vbot.music-show.v1",
+  "id": "theatre",
+  "title": "小幕的第一次登台",
+  "music": {
+    "file": "music/theatre_show.wav",
+    "duration_s": 204,
+    "bpm": 96,
+    "bars": 80,
+    "beats_per_bar": 4
+  },
+  "choreography_status": "catalog_checked_live_calibration_pending",
+  "busy_policy": "skip_cue_keep_single_active_task",
+  "cues": [
+    {
+      "at_s": 2.5,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-0",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "speak",
+            "params": {
+              "text": "大家好，我是小幕。第一次登台，请给我一点勇气。"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 20,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-1",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "RELAXED_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 40,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-2",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 62.5,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-3",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "speak",
+            "params": {
+              "text": "听见你们的掌声了！原来勇敢，就是再向前一步。"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 80,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-4",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHM"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 100,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-5",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "TWIST_BUTT"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 122.5,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-6",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "speak",
+            "params": {
+              "text": "蝴蝶带来一封信：跟着自己的心跳，也能找到节奏。"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 140,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-7",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "ROCKYOU"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 160,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-8",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 182.5,
+      "request": {
+        "version": 1,
+        "request_id": "replace-theatre-9",
+        "timeout_ms": 18000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "cue",
+            "action": "speak",
+            "params": {
+              "text": "谢谢你们，陪我完成第一次演出。星幕剧团，下次见！"
+            },
+            "after": []
+          }
+        ]
+      }
+    }
+  ]
+}

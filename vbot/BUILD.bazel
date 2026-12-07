@@ -1,0 +1,43 @@
+py_library(
+    name = "application",
+    srcs = [
+        "health_monitor/__init__.py",
+        "health_monitor/model.py",
+        "health_monitor/runtime.py",
+        "health_monitor/http_server.py",
+        "health_monitor/main.py",
+    ],
+    imports = ["."],
+    data = ["health_monitor/action_catalog.json"],
+    visibility = ["//visibility:public"],
+)
+
+py_binary(
+    name = "main",
+    srcs = ["health_monitor/main.py"],
+    main = "health_monitor/main.py",
+    deps = [":application"],
+    python_version = "PY3",
+)
+
+py_test(
+    name = "model_test",
+    srcs = ["run_tests.py", "test_gateway.py", "test_http.py", "test_runtime.py"],
+    main = "run_tests.py",
+    deps = [":application"],
+    python_version = "PY3",
+)
+
+py_test(
+    name = "gateway_test",
+    srcs = ["run_tests.py", "test_gateway.py", "test_http.py", "test_runtime.py"],
+    main = "run_tests.py",
+    deps = [":application"],
+    python_version = "PY3",
+)
+
+filegroup(
+    name = "repository_files",
+    srcs = glob(["*.md", "*.py", "*.json", "health_monitor/*.py"]) + ["BUILD.bazel"],
+    visibility = ["//visibility:public"],
+)

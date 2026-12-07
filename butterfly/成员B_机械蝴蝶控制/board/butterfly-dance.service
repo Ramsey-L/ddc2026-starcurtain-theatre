@@ -1,0 +1,16 @@
+[Unit]
+Description=Butterfly Dance Service
+After=esp32-service.service
+Requires=esp32-service.service
+
+[Service]
+Type=simple
+WorkingDirectory=/root/butterfly
+ExecStart=/usr/bin/python3 /root/butterfly/butterfly_dance.py --port 9200 --service 9100
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/butterfly_dance.log
+StandardError=append:/var/log/butterfly_dance.log
+
+[Install]
+WantedBy=multi-user.target

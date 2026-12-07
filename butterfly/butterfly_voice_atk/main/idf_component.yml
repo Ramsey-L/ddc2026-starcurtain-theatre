@@ -1,0 +1,9 @@
+dependencies:
+  idf: ">=5.0"
+  ## esp-sr: AFE (noise suppression + VAD) + MultiNet offline command
+  ## recognition. WakeNet intentionally unused — we do push-to-talk.
+  ## ES8311 codec: present on the V1.1 board (analog mic + NS4150B);
+  ## the V1.0 board has no codec (digital MEMS mic + NS4168). voice_init
+  ## probes I2C 0x18 and picks the path at runtime.
+  espressif/esp-sr: "^2.6.2"
+  espressif/es8311: "~1.0.0"

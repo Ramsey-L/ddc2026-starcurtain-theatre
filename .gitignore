@@ -1,0 +1,12 @@
+.env
+.env.*
+*.token
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+.pio/
+build/
+logs/
+*.zip

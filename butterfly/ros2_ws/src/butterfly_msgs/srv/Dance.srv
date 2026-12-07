@@ -1,0 +1,9 @@
+# 启动一段动作序列。服务立即返回，序列在后台异步执行，
+# 不占用调用方线程，符合阶段七「蝴蝶侧接口应保持非阻塞」的要求。
+
+string sequence
+# 是否在已有序列执行时打断它
+bool preempt
+---
+bool accepted
+string message

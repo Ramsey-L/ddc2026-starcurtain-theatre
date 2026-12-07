@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "name": "vbot-command-server",
+  "module": "health_monitor.main",
+  "sdk_release": "edu-sdk-2026.11.18",
+  "source_files": [
+    "LICENSE",
+    "NOTICE",
+    "health_monitor/__init__.py",
+    "health_monitor/model.py",
+    "health_monitor/runtime.py",
+    "health_monitor/http_server.py",
+    "health_monitor/main.py",
+    "health_monitor/action_catalog.json"
+  ]
+}

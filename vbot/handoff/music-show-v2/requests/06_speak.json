@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-theatre-6",
+  "timeout_ms": 18000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "cue",
+      "action": "speak",
+      "params": {
+        "text": "蝴蝶带来一封信：跟着自己的心跳，也能找到节奏。"
+      },
+      "after": []
+    }
+  ]
+}

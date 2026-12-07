@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-06T02:30:01.497632+00:00",
+  "tests_passed": 14,
+  "existing_receiver_contract": "passed",
+  "mock_show_and_cleanup": "passed",
+  "device_contacted": false,
+  "live_choreography_calibration": "pending",
+  "music_origin": "original procedural synthesis, no third-party samples",
+  "tracks": [
+    {
+      "profile": "gentle",
+      "title": "微风花园",
+      "bpm": 80,
+      "seconds": 48.0
+    },
+    {
+      "profile": "playful",
+      "title": "发条野餐",
+      "bpm": 100,
+      "seconds": 48.0
+    },
+    {
+      "profile": "energetic",
+      "title": "霓虹小爪",
+      "bpm": 120,
+      "seconds": 48.0
+    }
+  ]
+}

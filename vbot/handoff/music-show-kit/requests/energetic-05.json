@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-energetic-5",
+  "timeout_ms": 30000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "dance",
+      "action": "perform",
+      "params": {
+        "preset": "ROCKYOU"
+      },
+      "after": []
+    }
+  ]
+}

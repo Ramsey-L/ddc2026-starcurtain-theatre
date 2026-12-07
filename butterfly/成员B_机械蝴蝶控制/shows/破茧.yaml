@@ -1,0 +1,40 @@
+# 蝴蝶舞台剧谱子示例
+#
+# 这是纯数据文件，改它不用改程序。
+#
+# 字段说明：
+#   ly   油门。0 = 停，100 = 中位（不扇或微扇），150 以上开始明显扇翅，200 最大。
+#   rx   转向。100 = 中位。方向符号尚未标定，这里先用 130 / 70 表示两侧。
+#   ease 该段的变化曲线：linear 匀速 / in 慢起 / out 慢收 / inout 两头慢。
+#        不写默认 inout，飞行里最自然。
+#
+# 写谱子的经验规则：
+#   1. 相邻关键帧的 ly 差值不要超过 40；超过 40 的跨度至少给 4 秒。
+#   2. 转向前先给足油门。油门低于 140 时转向基本看不出效果。
+#   3. 收尾一定要留 4 秒以上从 150 缓降到 100，急收油会掉高度。
+#   4. 全曲长度按电量算：满电到 30% 大约 10 分钟扇翅，但舞台剧建议控制在 2 分钟以内，
+#      留出余量应付重来。
+
+name: 破茧
+bpm: 72
+duration: 96
+fps: 20
+
+keys:
+  - {t: 0,   ly: 100, rx: 100, ease: out}
+  - {t: 6,   ly: 150, rx: 100, ease: inout}
+  - {t: 18,  ly: 170, rx: 100, ease: inout}
+  - {t: 30,  ly: 145, rx: 130, ease: inout}
+  - {t: 42,  ly: 155, rx: 100, ease: inout}
+  - {t: 54,  ly: 140, rx: 70,  ease: inout}
+  - {t: 66,  ly: 160, rx: 100, ease: inout}
+  - {t: 80,  ly: 120, rx: 100, ease: in}
+  - {t: 96,  ly: 100, rx: 100, ease: inout}
+
+cues:
+  - {t: 0,  event: light_fade_in}
+  - {t: 6,  event: takeoff}
+  - {t: 30, event: dog_start}
+  - {t: 66, event: dog_climax}
+  - {t: 80, event: light_fade_out}
+  - {t: 96, event: end}

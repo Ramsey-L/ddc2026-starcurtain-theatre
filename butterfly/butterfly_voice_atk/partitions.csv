@@ -1,0 +1,8 @@
+# Name,   Type, SubType, Offset,  Size, Flags
+# 16MB flash: 4MB app (ESP-SR engine + embedded voice clips) +
+# 8MB "model" partition for the MultiNet models (esp-sr builds and
+# flashes srmodels.bin into it automatically).
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 4M,
+model,    data, spiffs,  ,        8M,

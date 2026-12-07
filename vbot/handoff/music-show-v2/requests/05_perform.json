@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-theatre-5",
+  "timeout_ms": 18000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "cue",
+      "action": "perform",
+      "params": {
+        "preset": "TWIST_BUTT"
+      },
+      "after": []
+    }
+  ]
+}

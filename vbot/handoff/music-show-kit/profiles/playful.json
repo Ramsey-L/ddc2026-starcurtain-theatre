@@ -1,0 +1,111 @@
+{
+  "format": "vbot.music-show.v1",
+  "id": "playful",
+  "title": "发条野餐",
+  "music": {
+    "file": "music/playful.wav",
+    "duration_s": 48,
+    "bpm": 100,
+    "beats_per_bar": 4,
+    "bars": 20
+  },
+  "choreography_status": "catalog_checked_live_calibration_pending",
+  "busy_policy": "skip_cue_keep_single_active_task",
+  "cues": [
+    {
+      "at_s": 0.0,
+      "request": {
+        "version": 1,
+        "request_id": "replace-playful-1",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHM"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 9.6,
+      "request": {
+        "version": 1,
+        "request_id": "replace-playful-2",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "TWIST_BUTT"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 19.2,
+      "request": {
+        "version": 1,
+        "request_id": "replace-playful-3",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHM"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 28.8,
+      "request": {
+        "version": 1,
+        "request_id": "replace-playful-4",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "RHYTHMIC_SWING"
+            },
+            "after": []
+          }
+        ]
+      }
+    },
+    {
+      "at_s": 38.4,
+      "request": {
+        "version": 1,
+        "request_id": "replace-playful-5",
+        "timeout_ms": 30000,
+        "dry_run": true,
+        "nodes": [
+          {
+            "id": "dance",
+            "action": "perform",
+            "params": {
+              "preset": "TWIST_BUTT"
+            },
+            "after": []
+          }
+        ]
+      }
+    }
+  ]
+}

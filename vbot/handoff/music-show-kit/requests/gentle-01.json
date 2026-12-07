@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-gentle-1",
+  "timeout_ms": 30000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "dance",
+      "action": "perform",
+      "params": {
+        "preset": "RELAXED_SWING"
+      },
+      "after": []
+    }
+  ]
+}

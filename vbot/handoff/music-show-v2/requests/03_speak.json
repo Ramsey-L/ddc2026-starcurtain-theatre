@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-theatre-3",
+  "timeout_ms": 18000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "cue",
+      "action": "speak",
+      "params": {
+        "text": "听见你们的掌声了！原来勇敢，就是再向前一步。"
+      },
+      "after": []
+    }
+  ]
+}

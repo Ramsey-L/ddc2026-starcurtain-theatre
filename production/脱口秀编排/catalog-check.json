@@ -1,0 +1,26 @@
+{
+  "cue_count": 18,
+  "emotion_ids": [
+    0,
+    19,
+    27,
+    28,
+    43,
+    58,
+    59,
+    70,
+    71,
+    73,
+    74,
+    81
+  ],
+  "preset_candidates": [
+    "WAVE",
+    "CHEEKY",
+    "TWIST_BUTT",
+    "CHEER_L"
+  ],
+  "local_catalog_valid": true,
+  "live_verified": false,
+  "timebase": "speech anchor; rehearsal estimates only"
+}

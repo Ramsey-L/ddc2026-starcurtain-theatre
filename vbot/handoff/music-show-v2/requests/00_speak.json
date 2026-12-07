@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "request_id": "replace-theatre-0",
+  "timeout_ms": 18000,
+  "dry_run": true,
+  "nodes": [
+    {
+      "id": "cue",
+      "action": "speak",
+      "params": {
+        "text": "大家好，我是小幕。第一次登台，请给我一点勇气。"
+      },
+      "after": []
+    }
+  ]
+}

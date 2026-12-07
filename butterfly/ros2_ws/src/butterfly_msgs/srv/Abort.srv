@@ -1,0 +1,6 @@
+# 中止当前动作序列，立即归零。返回后序列已停止，蝴蝶回到停桨状态。
+
+bool force
+---
+bool stopped
+string message

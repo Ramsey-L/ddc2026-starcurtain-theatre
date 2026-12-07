@@ -1,0 +1,1133 @@
+{
+  "presets": {
+    "ACTION_DOWN_FROM_PHONE": {
+      "path": "action_down_from_phone.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT",
+        "LIGHT",
+        "SCREEN"
+      ]
+    },
+    "ACTION_SIT_FROM_PHONE": {
+      "path": "action_sit_from_phone.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "SCREEN",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "ACTION_STAND_FROM_PHONE": {
+      "path": "action_stand_from_phone.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "SCREEN",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOK_DOWN": {
+      "path": "atom/look_down.json",
+      "parameterized": false,
+      "resources": [
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOK_FORWARD": {
+      "path": "atom/look_forward.json",
+      "parameterized": false,
+      "resources": [
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOK_LEFT": {
+      "path": "atom/look_left.json",
+      "parameterized": false,
+      "resources": [
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOK_RIGHT": {
+      "path": "atom/look_right.json",
+      "parameterized": false,
+      "resources": [
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOK_UP": {
+      "path": "atom/look_up.json",
+      "parameterized": false,
+      "resources": [
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "MOVE_PARAM": {
+      "path": "atom/move_param.json",
+      "parameterized": true,
+      "resources": [
+        "LEGS",
+        "HEAD",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_180_L": {
+      "path": "atom/rotate_180_l.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_180_R": {
+      "path": "atom/rotate_180_r.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_360": {
+      "path": "atom/rotate_360.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_90_L": {
+      "path": "atom/rotate_90_l.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_90_R": {
+      "path": "atom/rotate_90_r.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROTATE_PARAM": {
+      "path": "atom/rotate_param.json",
+      "parameterized": true,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "BACK_OFF": {
+      "path": "actions/BACK_OFF.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "BOW_NEW_YEAR": {
+      "path": "actions/BOW_NEW_YEAR.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CAT": {
+      "path": "actions/CAT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CHASE_BALL": {
+      "path": "actions/CHASE_BALL.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CHEEKY": {
+      "path": "actions/CHEEKY.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CHEER_L": {
+      "path": "actions/CHEER_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CHEER_R": {
+      "path": "actions/CHEER_R.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CONDUCT": {
+      "path": "actions/CONDUCT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CRAWL": {
+      "path": "actions/CRAWL.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "CURIOUS": {
+      "path": "actions/CURIOUS.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DIG_HOLE": {
+      "path": "actions/DIG_HOLE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DIZZINESS": {
+      "path": "actions/DIZZINESS.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DOG": {
+      "path": "actions/DOG.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DOG_BARK": {
+      "path": "actions/DOG_BARK.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DRUM": {
+      "path": "actions/DRUM.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "DRUMER": {
+      "path": "actions/DRUMER.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "ELEPHANT": {
+      "path": "actions/ELEPHANT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "ENJOY": {
+      "path": "actions/ENJOY.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "EXCITED": {
+      "path": "actions/EXCITED.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "FORTUNE_CAT": {
+      "path": "actions/FORTUNE_CAT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "FORTUNE_CAT_L": {
+      "path": "actions/FORTUNE_CAT_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "GRIEVANCE": {
+      "path": "actions/GRIEVANCE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "GRIEVANCE_APP": {
+      "path": "actions/GRIEVANCE_APP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "GRIEVANCE_NOBODY": {
+      "path": "actions/GRIEVANCE_NOBODY.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "GUITAR": {
+      "path": "actions/GUITAR.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HAPPYBIRTHDAY": {
+      "path": "actions/HAPPYBIRTHDAY.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HAPPY_BOUNCE_B": {
+      "path": "actions/HAPPY_BOUNCE_B.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HAPPY_JUMP": {
+      "path": "actions/HAPPY_JUMP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HAPPY_LITTLE_JUMP": {
+      "path": "actions/HAPPY_LITTLE_JUMP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HEN": {
+      "path": "actions/HEN.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HIGH_FIVE_L": {
+      "path": "actions/HIGH_FIVE_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HIGH_FIVE_R": {
+      "path": "actions/HIGH_FIVE_R.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "HOWL_LIKE_WOLF": {
+      "path": "actions/HOWL_LIKE_WOLF.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "IDENTIFY": {
+      "path": "actions/IDENTIFY.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "JUMP_AHEAD": {
+      "path": "actions/JUMP_AHEAD.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "JUMP_FORWARD": {
+      "path": "actions/JUMP_FORWARD.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "JUMP_IN_PLACE": {
+      "path": "actions/JUMP_IN_PLACE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LICK_HAND": {
+      "path": "actions/LICK_HAND.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOKAROUND": {
+      "path": "actions/LOOKAROUND.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOKFORWARD": {
+      "path": "actions/LOOKFORWARD.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOKLEFT": {
+      "path": "actions/LOOKLEFT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "LOOKRIGHT": {
+      "path": "actions/LOOKRIGHT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "NEWYEAR_GREETING": {
+      "path": "actions/NEWYEAR_GREETING.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PARTROLALERT": {
+      "path": "actions/PARTROLALERT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PEE": {
+      "path": "actions/PEE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PIANO": {
+      "path": "actions/PIANO.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PIG": {
+      "path": "actions/PIG.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PILATES_D": {
+      "path": "actions/PILATES_D.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "POSE_C": {
+      "path": "actions/POSE_C.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "POSE_D": {
+      "path": "actions/POSE_D.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "POSE_E": {
+      "path": "actions/POSE_E.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "POSE_F": {
+      "path": "actions/POSE_F.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "PUSHUP": {
+      "path": "actions/PUSHUP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "RELAXED_SWING": {
+      "path": "actions/RELAXED_SWING.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "REPORT": {
+      "path": "actions/REPORT.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "RHYTHM": {
+      "path": "actions/RHYTHM.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "RHYTHMIC_SWING": {
+      "path": "actions/RHYTHMIC_SWING.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "ROCKYOU": {
+      "path": "actions/ROCKYOU.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "RUB_LEG_L": {
+      "path": "actions/RUB_LEG_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "RUB_LEG_R": {
+      "path": "actions/RUB_LEG_R.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SAXOPHONE": {
+      "path": "actions/SAXOPHONE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SAYNO": {
+      "path": "actions/SAYNO.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SAYYES": {
+      "path": "actions/SAYYES.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SCRATCH_HEAD_L": {
+      "path": "actions/SCRATCH_HEAD_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SCRATCH_HEAD_R": {
+      "path": "actions/SCRATCH_HEAD_R.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SELF_INTRODUCTION": {
+      "path": "actions/SELF_INTRODUCTION.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SHAKEHAND": {
+      "path": "actions/SHAKEHAND.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "SHAKEHAND_L": {
+      "path": "actions/SHAKEHAND_L.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "SITUP": {
+      "path": "actions/SITUP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "SMELL": {
+      "path": "actions/SMELL.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "STRETCH_SLEEP": {
+      "path": "actions/STRETCH_SLEEP.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "TICKLING_L": {
+      "path": "actions/TICKLING_L.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "TICKLING_R": {
+      "path": "actions/TICKLING_R.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "TILT_HEAD_LISTEN": {
+      "path": "actions/TILT_HEAD_LISTEN.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "TWIST_BUTT": {
+      "path": "actions/TWIST_BUTT.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "VIOLIN": {
+      "path": "actions/VIOLIN.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "WAKEUP": {
+      "path": "actions/WAKEUP.json",
+      "parameterized": false,
+      "resources": [
+        "SCREEN",
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    },
+    "WAVE": {
+      "path": "actions/WAVE.json",
+      "parameterized": false,
+      "resources": [
+        "LIGHT",
+        "SCREEN",
+        "LEGS",
+        "HEAD",
+        "AUDIO_OUT"
+      ]
+    },
+    "ACTIONS_ROTATE_360": {
+      "path": "actions/rotate_360.json",
+      "parameterized": false,
+      "resources": [
+        "LEGS",
+        "LIGHT",
+        "AUDIO_OUT"
+      ]
+    }
+  },
+  "emotion_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "light_modes": [
+    "FIXED_COLOR",
+    "GRADIENT",
+    "BREATHING",
+    "FLASHING",
+    "CIRCLE_AND_FLASH",
+    "PULSE"
+  ]
+}
